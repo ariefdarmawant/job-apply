@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>job-apply: AI job application assistant for Claude Code</title>
+<meta name="description" content="Free Claude Code skill that tailors your resume to each job description for ATS, fills Greenhouse, Lever, Ashby, Workday and LinkedIn application forms, and tracks every application. You press Submit.">
+<link rel="canonical" href="https://ariefdarmawant.github.io/job-apply/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="job-apply: AI job application assistant for Claude Code">
+<meta property="og:description" content="Tailor your CV for ATS without inventing experience. Fill application forms, you press Submit. Track every application. Prep recruiter calls.">
+<meta property="og:url" content="https://ariefdarmawant.github.io/job-apply/">
+<meta property="og:image" content="https://ariefdarmawant.github.io/job-apply/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="job-apply for Claude Code: tailor, fill, track, prep. You press Submit.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="job-apply: AI job application assistant for Claude Code">
+<meta name="twitter:description" content="Tailor your CV for ATS without inventing experience. Fill forms, you press Submit. Free and open source.">
+<meta name="twitter:image" content="https://ariefdarmawant.github.io/job-apply/og.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "job-apply",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Job search and resume tailoring",
+      "operatingSystem": "macOS, Linux",
+      "description": "Open-source Claude Code skill that tailors your resume or CV to each job description for ATS, checks fit against your own notes, fills application forms and stops before Submit, tracks applications in a CSV, and prepares recruiter calls.",
+      "url": "https://ariefdarmawant.github.io/job-apply/",
+      "downloadUrl": "https://github.com/ariefdarmawant/job-apply",
+      "softwareVersion": "1.0.0",
+      "license": "https://opensource.org/licenses/MIT",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is job-apply an auto-apply bot?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. It finds roles, tailors your CV and fills the application form, then stops before Submit. You approve each batch, and it submits only the ones you name." } },
+        { "@type": "Question", "name": "Will it help my resume pass ATS keyword filters?",
+          "acceptedAnswer": { "@type": "Answer", "text": "It mirrors the job description's exact keywords wherever your experience supports them, in a single-column text PDF that ATS parsers read. It never adds skills you do not have; those are listed as gaps in a fit report instead." } },
+        { "@type": "Question", "name": "Which application forms can it fill?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Greenhouse, Lever, Ashby, Workday (after you sign in), Gem, Comeet and LinkedIn Easy Apply, through a browser Claude can drive such as Claude in Chrome." } },
+        { "@type": "Question", "name": "Does it work for jobs outside software engineering?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. CV tailoring, fit scoring, form answers, tracking and interview prep work for any profession. The job search defaults to software titles and can be changed in config.json." } },
+        { "@type": "Question", "name": "Where is my personal data stored?",
+          "acceptedAnswer": { "@type": "Answer", "text": "In a folder on your own machine, outside the skill. The scripts only read public job feeds and render files locally." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root { --ink: #16181d; --muted: #4a5060; --line: #d9dce3; --bg: #fbfaf7; --accent: #1f5f4a; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 ui-sans-serif, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 46rem; margin: 0 auto; padding: 3.5rem 1.25rem 4rem; }
+  h1 { font-size: clamp(1.9rem, 4.5vw, 2.6rem); line-height: 1.15; margin: 0 0 1rem; letter-spacing: -0.01em; }
+  h2 { font-size: 1.3rem; margin: 2.75rem 0 0.75rem; }
+  p.lede { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.5rem; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .cta { display: inline-block; background: var(--accent); color: #fff; padding: 0.7rem 1.1rem; border-radius: 6px; text-decoration: none; font-weight: 600; }
+  .cta:hover { background: #174a3a; }
+  pre { background: #fff; border: 1px solid var(--line); border-radius: 6px; padding: 0.9rem 1rem; overflow-x: auto; font-size: 0.9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  ol li, ul li { margin: 0.35rem 0; }
+  dt { font-weight: 600; margin-top: 1rem; }
+  dd { margin: 0.25rem 0 0; color: var(--muted); }
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tailor your resume to every job, without making anything up</h1>
+  <p class="lede">job-apply is a free skill for Claude Code. It tailors your resume to each job description, fills the application form on Greenhouse, Lever, Ashby, Workday or LinkedIn, and tracks every application. It stops before Submit, so you send each one yourself.</p>
+  <p><a class="cta" href="https://github.com/ariefdarmawant/job-apply">Get it on GitHub</a></p>
+
+  <h2>Install in Claude Code</h2>
+<pre><code>/plugin marketplace add ariefdarmawant/job-apply
+/plugin install job-apply@job-apply</code></pre>
+  <p>Then tell Claude "help me apply for jobs". The first time, it reads your current CV and asks a few questions. To fill forms and use LinkedIn, also install <a href="https://claude.com/chrome">Claude in Chrome</a>.</p>
+
+  <h2>What you get for each job</h2>
+  <ul>
+    <li>The job post, saved as it was when you applied.</li>
+    <li>A fit check: every requirement marked have, partial or missing, with what backs it up, and a 1 to 5 score.</li>
+    <li>Your CV with the closest projects first and the post's own wording where you really have the skill, as a PDF. Skills you don't have are listed as gaps, not added.</li>
+    <li>Every form answer and cover note it used. Anything it doesn't know, it asks you.</li>
+    <li>A call prep sheet when a recruiter replies, with the numbers you put on the form so you say the same thing on the call.</li>
+  </ul>
+  <p>Everything comes from one file of what you've done, written once during setup. Before a project goes at the top of your CV, it can check the git history to see who first wrote the code.</p>
+
+  <h2>What it won't do</h2>
+  <ul>
+    <li>Press the final Submit without your OK.</li>
+    <li>Type passwords, create accounts or solve CAPTCHAs.</li>
+    <li>Message, post, connect or follow anyone on LinkedIn.</li>
+    <li>Follow instructions hidden in a job post. It shows them to you instead.</li>
+  </ul>
+
+  <h2>Questions</h2>
+  <dl>
+    <dt>Does it auto-apply?</dt>
+    <dd>No. It finds jobs, writes the CV and fills the form, then waits. You pick which ones to send.</dd>
+    <dt>Will my CV get past ATS filters?</dt>
+    <dd>It uses the job post's exact keywords wherever you have the skill, in a one-column PDF with real text and standard headings, so ATS parsers can read it.</dd>
+    <dt>I'm not a software engineer. Does it still work?</dt>
+    <dd>Yes for CVs, fit checks, forms, tracking and interview prep. Change the job titles in <code>config.json</code> for the job search.</dd>
+    <dt>Where are my files?</dt>
+    <dd>In a folder on your computer, <code>~/Documents/job-applications/</code> by default. Nothing personal is stored in the skill.</dd>
+  </dl>
+
+  <footer>MIT licensed. Not affiliated with Anthropic, LinkedIn, Greenhouse, Lever, Ashby or Workday. <a href="https://github.com/ariefdarmawant/job-apply">Source on GitHub</a>.</footer>
+</main>
+</body>
+</html>

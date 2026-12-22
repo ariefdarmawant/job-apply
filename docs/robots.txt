@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ariefdarmawant.github.io/job-apply/sitemap.xml

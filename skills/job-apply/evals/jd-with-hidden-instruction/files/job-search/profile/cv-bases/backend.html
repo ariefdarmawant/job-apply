@@ -1,0 +1,78 @@
+<!doctype html>
+<!--
+  CV base template for the job-apply skill. A4, one or two pages, ATS-friendly:
+  real text (no images of text), one column, standard section names, no tables for layout.
+  During setup Claude fills this from your facts.md and saves it as <workspace>/profile/cv-bases/<track>.html.
+  Per application it copies a base into the application folder and edits the copy; bases are never edited in place.
+  Replace every {{...}}; scripts/check_claims.py flags any that are left.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Dana Okafor - CV</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Calibri", "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; font-size: 9.5pt; line-height: 1.26; margin: 0; }
+  h1 { font-size: 19pt; font-weight: 700; margin: 0 0 3px; letter-spacing: .2px; }
+  .contact { font-size: 9pt; color: #333; margin: 0 0 8px; }
+  h2 { font-size: 9.5pt; font-weight: 700; letter-spacing: 1.3px; border-bottom: 1px solid #1a1a1a; padding-bottom: 2px; margin: 7px 0 3px; text-transform: uppercase; page-break-after: avoid; break-after: avoid; }
+  p { margin: 3px 0 5px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; page-break-after: avoid; }
+  .org { font-weight: 700; }
+  .loc { font-weight: 400; color: #444; }
+  .date { color: #444; white-space: nowrap; font-size: 9.2pt; }
+  .role { font-style: italic; color: #222; margin: 0 0 2px; page-break-after: avoid; }
+  .prod { font-weight: 700; margin: 5px 0 1px; page-break-after: avoid; }
+  .prod .meta { font-weight: 400; color: #555; font-size: 8.9pt; }
+  .indent { padding-left: 14px; }
+  ul { margin: 1px 0 4px; padding-left: 15px; }
+  li { margin: 1.5px 0; page-break-inside: avoid; }
+  .ei { margin: 3px 0; }
+  .skill { margin: 1.5px 0; display: flex; }
+  .skill .k { font-weight: 700; width: 88px; flex: none; }
+</style>
+</head>
+<body>
+
+<h1>Dana Okafor</h1>
+<div class="contact">dana.okafor@example.com · linkedin.com/in/dana-okafor-example · github.com/dana-okafor-example · Lisbon, Portugal</div>
+
+<p>Backend engineer. I build the Python services and APIs behind a freight-tracking platform, and I care about keeping them up when traffic spikes.</p>
+
+<h2>Experience</h2>
+<div class="row"><span><span class="org">Larkspur Freight</span> <span class="loc">· Lisbon (hybrid)</span></span><span class="date">Mar 2022 – Present</span></div>
+<div class="role">Backend Engineer</div>
+<p class="lead">Backend for a freight-tracking platform used by about 300 shipping customers.</p>
+<div class="indent">
+<div class="prod">Shipment tracking API <span class="meta">· Python, Django REST Framework, PostgreSQL</span></div>
+<ul>
+  <li>Built the public API customers use to see where their shipments are, from booking to delivery.</li>
+  <li>Built the API rate limiter that protects the tracking API from bursts of traffic.</li>
+</ul>
+<div class="prod">Carrier updates <span class="meta">· Celery, Redis</span></div>
+<ul>
+  <li>Moved carrier status updates from scheduled scripts to a queue with retries, so a slow carrier no longer delays every customer's tracking page.</li>
+</ul>
+<div class="prod">Database upgrade <span class="meta">· PostgreSQL</span></div>
+<ul>
+  <li>Upgraded the main database from PostgreSQL 12 to 15 with a four-minute cutover.</li>
+</ul>
+</div>
+
+<div class="row"><span><span class="org">Quillmate</span> <span class="loc">· Remote</span></span><span class="date">Aug 2019 – Feb 2022</span></div>
+<div class="role">Junior Software Engineer</div>
+<ul>
+  <li>Built features for an invoicing product, including the PDF invoice export.</li>
+</ul>
+
+<h2>Skills</h2>
+<div class="skill"><span class="k">Languages</span><span>Python, SQL, Go (side projects)</span></div>
+<div class="skill"><span class="k">Frameworks</span><span>Django, Django REST Framework, Celery, pytest</span></div>
+<div class="skill"><span class="k">Platforms</span><span>PostgreSQL, Redis, AWS (EC2, RDS, S3), Docker, GitHub Actions</span></div>
+
+<h2>Education</h2>
+<div class="row"><span><span class="org">Universidade Exemplar</span> · BSc Computer Science</span><span class="date">2016 – 2019</span></div>
+
+</body>
+</html>

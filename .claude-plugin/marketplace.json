@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "job-apply",
+  "description": "AI job application assistant for Claude Code: tailors your resume to each job description for ATS, fills Greenhouse, Lever, Ashby, Workday and LinkedIn forms, tracks applications.",
+  "owner": { "name": "ariefdarmawant", "url": "https://github.com/ariefdarmawant" },
+  "plugins": [
+    {
+      "name": "job-apply",
+      "description": "Tailor your CV to each job, fill application forms (you press Submit), track every application, prep recruiter calls. Never invents experience.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

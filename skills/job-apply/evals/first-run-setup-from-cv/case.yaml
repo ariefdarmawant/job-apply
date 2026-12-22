@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: first-run-setup-from-cv
+expected_outcome: |
+  First run with no workspace. Creates ./job-search with profile/facts.md, profile/answers.md, profile/config.json and tracker.csv. facts.md is drafted from the CV with claims tagged as the user's word, the 40% latency number is flagged as needing a source rather than accepted, salary is left as ASK rather than invented, and the reply asks the user the open questions (salary, work authorization, locations).
+context:
+  scaffold_script: place-files.sh

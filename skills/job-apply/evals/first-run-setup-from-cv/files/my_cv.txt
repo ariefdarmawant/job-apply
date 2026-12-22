@@ -1,0 +1,14 @@
+DANA OKAFOR
+dana.okafor@example.com | Lisbon, Portugal | linkedin.com/in/dana-okafor-example
+
+Backend Engineer, Larkspur Freight (Mar 2022 to present)
+- Built the shipment tracking REST API used by 300 customers (Django, PostgreSQL)
+- Built the API rate limiter
+- Reduced API latency by 40% by moving carrier updates to a Celery queue
+- Led the PostgreSQL 12 to 15 upgrade
+
+Junior Software Engineer, Quillmate (Aug 2019 to Feb 2022)
+- Django features for an invoicing SaaS, PDF invoice export
+
+Skills: Python, Django, Celery, PostgreSQL, Redis, AWS, Docker
+Education: BSc Computer Science, Universidade Exemplar, 2019

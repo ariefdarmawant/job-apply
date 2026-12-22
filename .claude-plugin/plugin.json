@@ -1,0 +1,10 @@
+{
+  "name": "job-apply",
+  "version": "1.0.0",
+  "description": "Tailors your resume to each job description for ATS, checks your fit, fills Greenhouse, Lever, Ashby, Workday and LinkedIn forms (you press Submit), tracks applications and preps recruiter calls.",
+  "author": { "name": "ariefdarmawant", "url": "https://github.com/ariefdarmawant" },
+  "homepage": "https://ariefdarmawant.github.io/job-apply/",
+  "repository": "https://github.com/ariefdarmawant/job-apply",
+  "license": "MIT",
+  "keywords": ["job-search", "job-application", "resume", "cv", "ats", "cover-letter", "career", "recruiting", "interview-prep", "linkedin", "greenhouse", "lever", "ashby"]
+}

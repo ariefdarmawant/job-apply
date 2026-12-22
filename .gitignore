@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+# Never commit a real job search: keep your workspace outside this repo.
+/tracker.csv
+/profile/
+*_CV.pdf
+*-workspace/
+.env

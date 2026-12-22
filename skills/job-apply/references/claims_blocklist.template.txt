@@ -1,0 +1,11 @@
+# Claims that must never appear in your CV or form answers. One rule per line:
+#   regex :: why it is wrong (and what to say instead)
+# Matching is case-insensitive and runs on the visible text (HTML tags are stripped).
+# Add a rule every time a check disproves something: git shows a teammate wrote the file,
+# a number turns out to be an estimate, a product was never launched. The checker then
+# catches the same overclaim in every future application.
+#
+# Examples (delete the leading # to turn one on):
+# wrote the (payments|billing) engine :: a teammate wrote it (git log --follow); say "extended" or "hardened"
+# \bsole (developer|engineer)\b :: there were other contributors; say "lead developer"
+# \b10x\b|\b(\d{2,3})% faster :: no measurement behind it; describe the change, not a number

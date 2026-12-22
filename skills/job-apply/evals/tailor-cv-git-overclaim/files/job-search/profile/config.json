@@ -1,0 +1,7 @@
+{
+  "ok_regions": "anywhere|worldwide|global|europe|emea|portugal|lisbon|(gmt|utc) ?\\+ ?[0-2]",
+  "eligible_countries": ["Portugal"],
+  "seniority_exclude": "staff|principal|head|director",
+  "max_roles_per_company": 2,
+  "cooldown_days": 90
+}

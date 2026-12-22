@@ -1,0 +1,73 @@
+<!doctype html>
+<!--
+  CV base template for the job-apply skill. A4, one or two pages, ATS-friendly:
+  real text (no images of text), one column, standard section names, no tables for layout.
+  During setup Claude fills this from your facts.md and saves it as <workspace>/profile/cv-bases/<track>.html.
+  Per application it copies a base into the application folder and edits the copy; bases are never edited in place.
+  Replace every {{...}}; scripts/check_claims.py flags any that are left.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{FULL_NAME}} - CV</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Calibri", "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; font-size: 9.5pt; line-height: 1.26; margin: 0; }
+  h1 { font-size: 19pt; font-weight: 700; margin: 0 0 3px; letter-spacing: .2px; }
+  .contact { font-size: 9pt; color: #333; margin: 0 0 8px; }
+  h2 { font-size: 9.5pt; font-weight: 700; letter-spacing: 1.3px; border-bottom: 1px solid #1a1a1a; padding-bottom: 2px; margin: 7px 0 3px; text-transform: uppercase; page-break-after: avoid; break-after: avoid; }
+  p { margin: 3px 0 5px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; page-break-after: avoid; }
+  .org { font-weight: 700; }
+  .loc { font-weight: 400; color: #444; }
+  .date { color: #444; white-space: nowrap; font-size: 9.2pt; }
+  .role { font-style: italic; color: #222; margin: 0 0 2px; page-break-after: avoid; }
+  .prod { font-weight: 700; margin: 5px 0 1px; page-break-after: avoid; }
+  .prod .meta { font-weight: 400; color: #555; font-size: 8.9pt; }
+  .indent { padding-left: 14px; }
+  ul { margin: 1px 0 4px; padding-left: 15px; }
+  li { margin: 1.5px 0; page-break-inside: avoid; }
+  .ei { margin: 3px 0; }
+  .skill { margin: 1.5px 0; display: flex; }
+  .skill .k { font-weight: 700; width: 88px; flex: none; }
+</style>
+</head>
+<body>
+
+<h1>{{FULL_NAME}}</h1>
+<div class="contact">{{EMAIL}} · {{LINKEDIN_URL}} · {{GITHUB_OR_PORTFOLIO_URL}} · {{CITY_COUNTRY}}</div>
+
+<!-- Two or three sentences: what you build, for whom, with what. May name the target role's title if it is honest. -->
+<p>{{SUMMARY}}</p>
+
+<h2>Experience</h2>
+<div class="row"><span><span class="org">{{EMPLOYER}}</span> <span class="loc">· {{LOCATION_OR_REMOTE}}</span></span><span class="date">{{START}} – {{END_OR_PRESENT}}</span></div>
+<div class="role">{{TITLE}}</div>
+<p class="lead">{{ONE_LINE_SCOPE}}</p>
+
+<!-- One .prod block per project. Reorder per job so the best match comes first; drop blocks that do nothing for the role. -->
+<div class="indent">
+<div class="prod">{{PROJECT}} <span class="meta">· {{WHAT_IT_IS}} · {{KEY_TOOLS}}</span></div>
+<ul>
+  <li>{{WHAT_YOU_DID_AND_WHAT_CHANGED}}</li>
+  <li>{{WHAT_YOU_DID_AND_WHAT_CHANGED}}</li>
+</ul>
+</div>
+
+<div class="row"><span><span class="org">{{EARLIER_EMPLOYER}}</span> <span class="loc">· {{LOCATION}}</span></span><span class="date">{{START}} – {{END}}</span></div>
+<div class="role">{{TITLE}}</div>
+<ul>
+  <li>{{WHAT_YOU_DID_AND_WHAT_CHANGED}}</li>
+</ul>
+
+<h2>Skills</h2>
+<div class="skill"><span class="k">Languages</span><span>{{LANGUAGES}}</span></div>
+<div class="skill"><span class="k">Frameworks</span><span>{{FRAMEWORKS}}</span></div>
+<div class="skill"><span class="k">Platforms</span><span>{{PLATFORMS}}</span></div>
+
+<h2>Education</h2>
+<div class="row"><span><span class="org">{{SCHOOL}}</span> · {{DEGREE}}</span><span class="date">{{START}} – {{END}}</span></div>
+
+</body>
+</html>

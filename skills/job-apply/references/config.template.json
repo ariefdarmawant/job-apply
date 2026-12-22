@@ -1,0 +1,14 @@
+{
+  "_about": "Filters for scripts/sweep.py. Every value is optional; delete a key to use the built-in default. Regex values are case-insensitive. Keys starting with _ are ignored.",
+  "_ok_regions_help": "Location text that means you can take the job from where you live. Add your country, region, big cities you would move to, and your time zone, e.g. \"anywhere|worldwide|global|emea|europe|portugal|lisbon|(gmt|utc) ?\\\\+ ?[0-2]\".",
+  "ok_regions": "anywhere|worldwide|global",
+  "_eligible_countries_help": "Countries you can legally work from, as job boards spell them (Himalayas uses these to mark remote jobs you are allowed to take).",
+  "eligible_countries": [],
+  "title_include": "engineer|developer",
+  "_seniority_exclude_help": "Titles above your level, e.g. \"senior|staff|principal|\\\\blead\\\\b|head|director|manager\". Empty keeps every level.",
+  "seniority_exclude": "",
+  "_tech_keywords_help": "At least one must appear in the title. Empty disables the check (useful outside software).",
+  "himalayas_queries": ["backend", "full stack", "software engineer", "frontend", "platform engineer", "ai engineer"],
+  "max_roles_per_company": 2,
+  "cooldown_days": 90
+}
